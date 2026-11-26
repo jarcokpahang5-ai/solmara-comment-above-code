@@ -8,7 +8,7 @@ Pure Python 3 standard library, deterministic, no network.
 
 import os
 
-ENTRY = "# I wrote this at 3 AM. It works. Nobody knows why. Please don't touch it."
+ENTRY = "# I wrote this at 3 AM. It works. Nobody knows why. Not even me. Please don't touch it."
 
 
 def main():
